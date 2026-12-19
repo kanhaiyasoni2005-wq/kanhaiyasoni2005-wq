@@ -1,29 +1,16 @@
 # Kanhaiya Soni
 
-**Flutter Developer · Android apps · Python/FastAPI backends**
+Flutter developer building Android apps and Python/FastAPI backends. I work with Dart, Firebase and REST APIs, from app screens and state management through database-backed endpoints.
 
-I build Flutter apps that connect to real services, from shopping carts and sign-in to REST APIs. My flagship project, **Grofix**, is an Android app for groceries and home services in Bhind, Madhya Pradesh.
+## Projects
 
-[Download Grofix on Google Play](https://play.google.com/store/apps/details?id=com.aethon.grofix) · [View the Flutter source](https://github.com/kanhaiyasoni2005-wq/Grofix)
-
-## Featured projects
-
-| Project | What it shows |
+| Project | What I built |
 | --- | --- |
-| [Grofix](https://github.com/kanhaiyasoni2005-wq/Grofix) | Published Android app built with Flutter and Dart, using Firebase Authentication and Provider for cart state. |
-| [Grofix Admin](https://github.com/kanhaiyasoni2005-wq/grofix_admin) | Companion Flutter admin project using Firebase Auth, Cloud Firestore, and Firebase Storage. |
-| [CSC Backend](https://github.com/kanhaiyasoni2005-wq/csc_backend) | Python and FastAPI backend for a service-order app, with PostgreSQL and token-based authentication. |
+| [Grofix](https://github.com/kanhaiyasoni2005-wq/Grofix) · [Google Play](https://play.google.com/store/apps/details?id=com.aethon.grofix) | Android app for groceries and local services in Bhind, with Firebase sign-in and Provider-based cart state. |
+| [Grofix Admin](https://github.com/kanhaiyasoni2005-wq/grofix_admin) | Companion Flutter app for product and order management, with barcode scanning. |
+| [CSC Backend](https://github.com/kanhaiyasoni2005-wq/csc_backend) | FastAPI and PostgreSQL backend for a service-order app, including authentication and payment verification. |
+| [Glowroom](https://github.com/kanhaiyasoni2005-wq/Glowroom) | Flutter spa-service prototype with Firestore-backed listings and a cart. |
 
-## Tech stack
+**Tools:** Flutter · Dart · Provider · Firebase Auth · Cloud Firestore · Firebase Storage · Python · FastAPI · SQLAlchemy · PostgreSQL
 
-- **Mobile:** Flutter, Dart, Provider
-- **Backend:** Python, FastAPI, REST APIs, SQLAlchemy
-- **Data and authentication:** PostgreSQL, Firebase Authentication, Cloud Firestore, Firebase Storage
-
-## Currently building
-
-A Flutter service-order flow that connects file uploads, order creation, and server-side payment verification.
-
-## Open to work
-
-Open to junior Flutter developer roles and internships, including remote opportunities in India.
+Open to junior Flutter roles and internships in Indore or remote across India. [Connect on LinkedIn](https://www.linkedin.com/in/kanhaiya-soni-6a291739b/).
